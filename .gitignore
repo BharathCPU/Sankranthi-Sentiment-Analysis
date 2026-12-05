@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/output/*.json
+!data/output/sample_report.json

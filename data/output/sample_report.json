@@ -1,0 +1,649 @@
+{
+  "project": "Sankranthi Festival Sentiment Intelligence",
+  "festival": {
+    "name": "Sankranthi/Pongal",
+    "year": 2027,
+    "start_date": "2027-01-13",
+    "end_date": "2027-01-16",
+    "research_as_of": "2026-12-04"
+  },
+  "overall_sentiment": {
+    "label": "Insufficient Evidence",
+    "score": null,
+    "confidence": 0.0,
+    "summary": "Sample report contains no current evidence."
+  },
+  "states": [
+    {
+      "state": "Andhra Pradesh",
+      "overall_sentiment": {
+        "label": "Insufficient Evidence",
+        "score": null,
+        "confidence": 0.0,
+        "summary": "Sample report contains no current evidence."
+      },
+      "regions": [
+        {
+          "region_name": "Vijayawada",
+          "region_type": "Commercial and transport hub",
+          "economic_relevance": "Vijayawada is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Retail",
+            "Transport",
+            "Food"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        },
+        {
+          "region_name": "Guntur",
+          "region_type": "Agricultural and commercial",
+          "economic_relevance": "Guntur is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Agriculture",
+            "Retail",
+            "Food"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        },
+        {
+          "region_name": "Godavari agricultural belt",
+          "region_type": "Agricultural region",
+          "economic_relevance": "Godavari agricultural belt is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Agriculture",
+            "Food processing"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        }
+      ],
+      "state_summary": "Sample only; no state-level sentiment is asserted."
+    },
+    {
+      "state": "Telangana",
+      "overall_sentiment": {
+        "label": "Insufficient Evidence",
+        "score": null,
+        "confidence": 0.0,
+        "summary": "Sample report contains no current evidence."
+      },
+      "regions": [
+        {
+          "region_name": "Hyderabad",
+          "region_type": "Metropolitan commercial hub",
+          "economic_relevance": "Hyderabad is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Retail",
+            "Hospitality",
+            "Transport"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        },
+        {
+          "region_name": "Warangal",
+          "region_type": "Regional commercial and agricultural hub",
+          "economic_relevance": "Warangal is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Retail",
+            "Agriculture"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        },
+        {
+          "region_name": "Nizamabad",
+          "region_type": "Agricultural and regional market",
+          "economic_relevance": "Nizamabad is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Agriculture",
+            "Food"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        }
+      ],
+      "state_summary": "Sample only; no state-level sentiment is asserted."
+    },
+    {
+      "state": "Tamil Nadu",
+      "overall_sentiment": {
+        "label": "Insufficient Evidence",
+        "score": null,
+        "confidence": 0.0,
+        "summary": "Sample report contains no current evidence."
+      },
+      "regions": [
+        {
+          "region_name": "Chennai",
+          "region_type": "Metropolitan commercial and transport hub",
+          "economic_relevance": "Chennai is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Retail",
+            "Hospitality",
+            "Transport"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        },
+        {
+          "region_name": "Coimbatore",
+          "region_type": "Industrial and textile hub",
+          "economic_relevance": "Coimbatore is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Textiles",
+            "Retail",
+            "Food"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        },
+        {
+          "region_name": "Thanjavur and Cauvery delta",
+          "region_type": "Agricultural region",
+          "economic_relevance": "Thanjavur and Cauvery delta is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Agriculture",
+            "Food processing"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        }
+      ],
+      "state_summary": "Sample only; no state-level sentiment is asserted."
+    },
+    {
+      "state": "Kerala",
+      "overall_sentiment": {
+        "label": "Insufficient Evidence",
+        "score": null,
+        "confidence": 0.0,
+        "summary": "Sample report contains no current evidence."
+      },
+      "regions": [
+        {
+          "region_name": "Kochi",
+          "region_type": "Commercial and tourism hub",
+          "economic_relevance": "Kochi is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Retail",
+            "Hospitality",
+            "Transport"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        },
+        {
+          "region_name": "Thrissur",
+          "region_type": "Regional commerce and cultural hub",
+          "economic_relevance": "Thrissur is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Retail",
+            "Jewellery",
+            "Food"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        },
+        {
+          "region_name": "Palakkad",
+          "region_type": "Agricultural and transport region",
+          "economic_relevance": "Palakkad is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Agriculture",
+            "Transport"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        }
+      ],
+      "state_summary": "Sample only; no state-level sentiment is asserted."
+    },
+    {
+      "state": "Karnataka",
+      "overall_sentiment": {
+        "label": "Insufficient Evidence",
+        "score": null,
+        "confidence": 0.0,
+        "summary": "Sample report contains no current evidence."
+      },
+      "regions": [
+        {
+          "region_name": "Bengaluru",
+          "region_type": "Metropolitan commercial hub",
+          "economic_relevance": "Bengaluru is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Retail",
+            "Hospitality",
+            "Transport"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        },
+        {
+          "region_name": "Mysuru",
+          "region_type": "Tourism and cultural hub",
+          "economic_relevance": "Mysuru is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Tourism",
+            "Retail",
+            "Food"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        },
+        {
+          "region_name": "Mandya",
+          "region_type": "Agricultural region",
+          "economic_relevance": "Mandya is a candidate region for research. This sample includes no verified current economic or festival evidence.",
+          "business_sectors": [
+            "Agriculture",
+            "Food processing"
+          ],
+          "sentiment": {
+            "cultural": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "business": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            },
+            "harvesting": {
+              "label": "Insufficient Evidence",
+              "score": null,
+              "confidence": 0.0,
+              "summary": "No current evidence is included in this sample."
+            }
+          },
+          "business_opportunities": [],
+          "risks": [],
+          "evidence": [],
+          "evidence_gap": "Sample report only; no sources were searched or retrieved."
+        }
+      ],
+      "state_summary": "Sample only; no state-level sentiment is asserted."
+    }
+  ],
+  "source_directory": [],
+  "business_sector_summaries": [],
+  "cross_state_comparison": {
+    "most_positive_business_regions": [],
+    "strongest_harvesting_regions": [],
+    "highest_cultural_activity_regions": [],
+    "major_risks": [],
+    "business_opportunities": []
+  },
+  "completeness": {
+    "states_completed": 0,
+    "states_required": 5,
+    "regions_required": 15,
+    "regions_researched": 0,
+    "sources_discovered": 0,
+    "sources_retrieved": 0,
+    "evidence_records": 0,
+    "sentiment_classifications": 45,
+    "missing_data": [
+      "Andhra Pradesh/Vijayawada/cultural",
+      "Andhra Pradesh/Vijayawada/business",
+      "Andhra Pradesh/Vijayawada/harvesting",
+      "Andhra Pradesh/Guntur/cultural",
+      "Andhra Pradesh/Guntur/business",
+      "Andhra Pradesh/Guntur/harvesting",
+      "Andhra Pradesh/Godavari agricultural belt/cultural",
+      "Andhra Pradesh/Godavari agricultural belt/business",
+      "Andhra Pradesh/Godavari agricultural belt/harvesting",
+      "Telangana/Hyderabad/cultural",
+      "Telangana/Hyderabad/business",
+      "Telangana/Hyderabad/harvesting",
+      "Telangana/Warangal/cultural",
+      "Telangana/Warangal/business",
+      "Telangana/Warangal/harvesting",
+      "Telangana/Nizamabad/cultural",
+      "Telangana/Nizamabad/business",
+      "Telangana/Nizamabad/harvesting",
+      "Tamil Nadu/Chennai/cultural",
+      "Tamil Nadu/Chennai/business",
+      "Tamil Nadu/Chennai/harvesting",
+      "Tamil Nadu/Coimbatore/cultural",
+      "Tamil Nadu/Coimbatore/business",
+      "Tamil Nadu/Coimbatore/harvesting",
+      "Tamil Nadu/Thanjavur and Cauvery delta/cultural",
+      "Tamil Nadu/Thanjavur and Cauvery delta/business",
+      "Tamil Nadu/Thanjavur and Cauvery delta/harvesting",
+      "Kerala/Kochi/cultural",
+      "Kerala/Kochi/business",
+      "Kerala/Kochi/harvesting",
+      "Kerala/Thrissur/cultural",
+      "Kerala/Thrissur/business",
+      "Kerala/Thrissur/harvesting",
+      "Kerala/Palakkad/cultural",
+      "Kerala/Palakkad/business",
+      "Kerala/Palakkad/harvesting",
+      "Karnataka/Bengaluru/cultural",
+      "Karnataka/Bengaluru/business",
+      "Karnataka/Bengaluru/harvesting",
+      "Karnataka/Mysuru/cultural",
+      "Karnataka/Mysuru/business",
+      "Karnataka/Mysuru/harvesting",
+      "Karnataka/Mandya/cultural",
+      "Karnataka/Mandya/business",
+      "Karnataka/Mandya/harvesting"
+    ],
+    "failed_regions": []
+  }
+}
